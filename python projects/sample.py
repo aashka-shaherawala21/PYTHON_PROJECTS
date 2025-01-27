@@ -1,0 +1,6 @@
+file= open('sample.txt','w')
+file.write('hello Aashka here, learning python!')
+file= open('sample.txt','r')
+content=file.read()
+print(content)
+file.close()
